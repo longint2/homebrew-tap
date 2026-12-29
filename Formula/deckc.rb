@@ -1,7 +1,6 @@
 class Deckc < Formula
   desc "Agent-native headless PPT compiler with deterministic layout linting"
   homepage "https://github.com/longint2/deckc"
-  version "0.2.0"
   license "MIT"
 
   on_macos do

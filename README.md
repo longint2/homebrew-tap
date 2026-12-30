@@ -29,7 +29,7 @@ Prebuilt binaries are currently provided for:
 - macOS Apple Silicon (`arm64`)
 - Linux (`x86_64`)
 
-For other platforms or to build from source (Rust 1.75+), see [longint2/deckc](https://github.com/longint2/deckc).
+For other platforms or to build from source (Rust 1.88+), see [longint2/deckc](https://github.com/longint2/deckc).
 
 ## Upgrading
 

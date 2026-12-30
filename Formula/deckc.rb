@@ -5,15 +5,15 @@ class Deckc < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/longint2/deckc/releases/download/v0.2.0/deckc-macos-arm64"
-      sha256 "58b28c85ab18d1d9d17761ec4c31a052249375d07940f400187abf5281dc29fc"
+      url "https://github.com/longint2/deckc/releases/download/v0.3.0/deckc-macos-arm64"
+      sha256 "d0145ee9e509d3cf1de5dfe179d7e62666fe7311c38e7428d86a8f17d0c280d8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/longint2/deckc/releases/download/v0.2.0/deckc-linux-x86_64"
-      sha256 "2ab09a2ad0ffec7e6b6eb5f7ba2f2b223fc26b9f7e6f71fa7d7e0af6012b0e15"
+      url "https://github.com/longint2/deckc/releases/download/v0.3.0/deckc-linux-x86_64"
+      sha256 "d6f6f26f67d966660def0cca80081abe56db321504643184fabebba681a6845e"
     end
   end
 

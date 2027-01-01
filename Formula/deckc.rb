@@ -1,19 +1,19 @@
 class Deckc < Formula
-  desc "Agent-native headless PPT compiler with deterministic layout linting"
+  desc "Agent-native headless PPT compiler with deterministic linting & built-in MCP server"
   homepage "https://github.com/longint2/deckc"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/longint2/deckc/releases/download/v0.3.0/deckc-macos-arm64"
-      sha256 "d0145ee9e509d3cf1de5dfe179d7e62666fe7311c38e7428d86a8f17d0c280d8"
+      url "https://github.com/longint2/deckc/releases/download/v0.4.0/deckc-macos-arm64"
+      sha256 "ee3a84df03ac5afff6f86d98467f7198e9e080099de82aeee571b228f506da4e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/longint2/deckc/releases/download/v0.3.0/deckc-linux-x86_64"
-      sha256 "d6f6f26f67d966660def0cca80081abe56db321504643184fabebba681a6845e"
+      url "https://github.com/longint2/deckc/releases/download/v0.4.0/deckc-linux-x86_64"
+      sha256 "1774606d050e36f22f8c0c56c679191365d83a1e8dcd702d2a615da39e0da3ac"
     end
   end
 
@@ -26,9 +26,10 @@ class Deckc < Formula
   end
 
   test do
-    assert_match "deckc", shell_output("#{bin}/deckc --version")
+    assert_match "0.4.0", shell_output("#{bin}/deckc --version")
     assert_match "deck:", shell_output("#{bin}/deckc schema")
-    system bin/"deckc", "init", testpath/"demo.yaml"
+    assert_match "earnings", shell_output("#{bin}/deckc templates")
+    system bin/"deckc", "init", testpath/"demo.yaml", "--template", "arch"
     assert_path_exists testpath/"demo.yaml"
     system bin/"deckc", "check", testpath/"demo.yaml", "--json"
   end

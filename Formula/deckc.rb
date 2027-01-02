@@ -5,15 +5,15 @@ class Deckc < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/longint2/deckc/releases/download/v0.6.0/deckc-macos-arm64"
-      sha256 "af100c32c4698ad8a8d6968bd81c0b1386fadd6d11516cdc3def97cc762a8980"
+      url "https://github.com/longint2/deckc/releases/download/v0.6.1/deckc-macos-arm64"
+      sha256 "a81cf5170b8cb6f8ad7c50d35fa3eb240bbccb9e3c1e81ce267548295fedbe1a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/longint2/deckc/releases/download/v0.6.0/deckc-linux-x86_64"
-      sha256 "17d27d748f6254b7215e15a0d2143ca68aa1364a46681f70effada524d61396d"
+      url "https://github.com/longint2/deckc/releases/download/v0.6.1/deckc-linux-x86_64"
+      sha256 "93e8a54426fcfc44933ae044a76cbb999c0c43b10d8016464746676594b5541f"
     end
   end
 
@@ -26,7 +26,7 @@ class Deckc < Formula
   end
 
   test do
-    assert_match "0.6.0", shell_output("#{bin}/deckc --version")
+    assert_match "0.6.1", shell_output("#{bin}/deckc --version")
     assert_match "deck:", shell_output("#{bin}/deckc schema")
     assert_match "earnings", shell_output("#{bin}/deckc templates")
     system bin/"deckc", "init", testpath/"demo.yaml", "--template", "arch"
